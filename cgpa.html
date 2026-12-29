@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GradeMate | CGPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+
+    <div class="logo">🎓 GradeMate</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="percentage.html">Percentage</a>
+        <a href="gpa.html">GPA</a>
+        <a href="cgpa.html">CGPA</a>
+    </nav>
+
+    <button id="themeButton">🌙</button>
+
+</header>
+
+<main class="page-main">
+
+    <div class="section-heading">
+        <h1>CGPA Calculator</h1>
+        <p>Calculate your cumulative GPA.</p>
+    </div>
+
+    <div class="calculator-card single-card">
+
+        <h3>🏆 Semester Details</h3>
+
+        <div id="cgpaSemesters">
+
+            <div class="subject-row">
+                <div>
+                    <label>Semester 1 GPA</label>
+                    <input type="number" class="semester-gpa"
+                           placeholder="Example: 8.5" min="0" max="10">
+                </div>
+
+                <div>
+                    <label>Semester 1 Credits</label>
+                    <input type="number" class="semester-credit"
+                           placeholder="Example: 20" min="0.01">
+                </div>
+            </div>
+
+            <div class="subject-row">
+                <div>
+                    <label>Semester 2 GPA</label>
+                    <input type="number" class="semester-gpa"
+                           placeholder="Example: 9" min="0" max="10">
+                </div>
+
+                <div>
+                    <label>Semester 2 Credits</label>
+                    <input type="number" class="semester-credit"
+                           placeholder="Example: 22" min="0.01">
+                </div>
+            </div>
+
+        </div>
+
+        <button class="secondary-button" id="addSemesterButton">
+            + Add Semester
+        </button>
+
+        <button class="calculate-button" id="cgpaButton">
+            Calculate CGPA
+        </button>
+
+        <div id="cgpaResult" class="result">
+            Your result will appear here.
+        </div>
+
+        <div class="page-navigation">
+
+            <a href="gpa.html" class="secondary-button">
+                ← Previous
+            </a>
+
+            <a href="index.html" class="primary-button">
+                Home 🏠
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
